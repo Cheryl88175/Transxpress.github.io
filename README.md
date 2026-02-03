@@ -3,7 +3,7 @@
 Welcome to the official repository for **TransXpress Clearing House**. This project hosts our professional landing page, designed to provide seamless customs clearing and global logistics solutions.
 
 ## 🌐 Live Website
-Check out our site here: **[https://yourusername.github.io](https://github.com)**
+Check out our site here: **[https://transxpress.github.io](https://transxpress.github.com)**
 *(Note: Replace the link above with your actual GitHub Pages URL)*
 
 ## 🛠 Business Services
